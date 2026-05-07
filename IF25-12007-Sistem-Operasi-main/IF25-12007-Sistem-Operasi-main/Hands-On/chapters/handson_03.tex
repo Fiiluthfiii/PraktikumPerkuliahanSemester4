@@ -1,0 +1,168 @@
+% ============================================================
+%  Hands-On 3 — Navigasi dan Manajemen Izin File Linux
+% ============================================================
+
+\chapter{Otomatisasi Proses Build dengan Makefile}
+\label{chap:handson-03}
+
+% --- 1. Tugas ---
+\section{Tugas}
+
+Jawablah pertanyaan-pertanyaan berikut berdasarkan hasil praktikum Anda.
+Sertakan bukti berupa \textit{screenshot} atau penggalan keluaran terminal
+yang relevan pada setiap jawaban.
+
+\begin{enumerate}
+    \item \textbf{[Topik Pertanyaan 1]}\\
+    \textit{Membuatlah sebuah direktori baru bernama tugas-kalkulator.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/1.png}
+    \caption{ Membuat direktori tugas-kalkulator dengan perintah mkdir}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 2]}\\
+    \textit{Membuat 3 file dengan nano.}
+    \textbf{Jawaban:}\\
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/2.png}
+    \caption{ Membuat file kalkulator.h}
+    \end{figure}
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/3.png}
+    \caption{ Membuat file kalkulator.c}
+    \end{figure}
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/4.png}
+    \caption{ Membuat file utama.c}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 3]}\\
+    \textit{Mengisi 3 file yang telah dibuat.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/5.png}
+    \caption{  Isi file kalkulator.h}
+    \end{figure}
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/6.png}
+    \caption{  Isi file kalkulator.c}
+    \end{figure}
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/7.png}
+    \caption{  Isi file utama.c}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 4]}\\
+    \textit{Menampilkan isi dari file yang telah dibuat.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/8.png}
+    \caption{  Tampilkan isi file dengan perintah cat}
+    \end{figure}
+    
+    \item \textbf{[Topik Pertanyaan 5]}\\
+    \textit{Mengkompilasiutama.c,kalkulator.c menjadi file objek lalu linking menjadifile
+    executable kalkulator-manual dan kemudian jalankan kalkulator-manual.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/9.png}
+    \caption{  Hasil Kompilasi}
+    \end{figure}
+    
+    \item \textbf{[Topik Pertanyaan 6]}\\
+    \textit{Menghapus file objek dan file executable yang telah dibuat menggunakan
+perintah rm.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/10.png}
+    \caption{  Menghapus file objek dan executable dengan perintah rm}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 7]}\\
+    \textit{Membuat file Makefile untuk mengotomatisasi proses kompilasi.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+     \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/11.png}
+    \caption{   Membuat Makefile dengan Nano}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 8]}\\
+    \textit{Mengisi file Makefile dengan aturan kompilasi yang sesuai.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/12.png}
+    \caption{  Isi file Makefile}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 9]}\\
+    \textit{Menjalankan file executable yang dihasilkan oleh Makefile dan member
+sihkan file objek.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/13.png}
+    \caption{  Menjalankan dan membersihkan file dengan perintah make}
+    \end{figure}
+
+\end{enumerate}
+
+% --- 2. Kesimpulan ---
+\newpage
+\section{Kesimpulan}
+
+\noindent\textit{[Berdasarkan praktikum yang telah dilakukan, dapat disimpulkan bahwa proses kompilasi program C menggunakan GCC terdiri dari beberapa tahapan, yaitu preprocessing, compilation, assembly, dan linking. Setiap tahapan tersebut memiliki peran penting dalam mengubah kode sumber secara bertahap hingga menjadi file executable yang dapat dijalankan. Dalam prosesnya, dihasilkan beberapa file dengan ekstensi tertentu seperti .i, .s, dan .o sebelum akhirnya program siap untuk dieksekusi. Selain itu, praktikum ini juga memperkenalkan penggunaan Makefile sebagai alat untuk mengotomatisasi proses build program, khususnya pada proyek yang terdiri dari banyak file. Dengan memanfaatkan aturan yang terdapat dalam Makefile, proses kompilasi menjadi lebih praktis dan efisien karena cukup dijalankan dengan satu perintah, yaitu make. Melalui praktikum ini, mahasiswa tidak hanya memahami tahapan kompilasi menggunakan GCC, tetapi juga mampu mengelola proses tersebut baik secara manual maupun otomatis, sehingga lebih siap dalam mengembangkan program dengan skala yang lebih kompleks.]}
+
+% --- 3. Lampiran: Bukti Penggunaan AI ---
+\newpage
+\section{Lampiran: Bukti Penggunaan AI}
+\label{sec:h03-lampiran-ai}
+
+Sesuai dengan kebijakan penggunaan kecerdasan buatan (AI) dalam kegiatan akademik,
+praktikan \textbf{wajib} mencantumkan setiap penggunaan alat bantu AI yang dilakukan
+selama pengerjaan hands-on ini. Ketidakjujuran dalam pelaporan penggunaan AI dianggap
+sebagai pelanggaran integritas akademik.
+
+\subsection{Identitas Penggunaan AI}
+
+\begin{table}[h]
+\caption{Informasi Alat AI yang Digunakan}
+\label{tab:h03-ai-info}
+\centering
+\begin{tabulary}{\textwidth}{|L|L|}
+\hline
+\textbf{Keterangan}   & \textbf{Isian} \\ \hline
+Nama alat AI          & \textit{(contoh: ChatGPT, GitHub Copilot, Gemini, dst.)} \\ \hline
+Versi / Model         & \textit{(contoh: GPT-4o, Gemini 1.5 Pro, dst.)} \\ \hline
+Tanggal penggunaan    & \textit{TODO: isi tanggal} \\ \hline
+Tujuan penggunaan     & \textit{TODO: jelaskan secara singkat untuk apa AI digunakan} \\ \hline
+\end{tabulary}
+\end{table}
+
+\subsection{Tangkapan Layar Percakapan AI}
+
+Sertakan tangkapan layar (\textit{screenshot}) percakapan dengan AI sebagai
+bukti otentik. Setiap gambar harus memperlihatkan \textbf{prompt} yang dikirimkan
+dan \textbf{respons} yang diterima secara jelas.
+
+\begin{figure}[h]
+    \centering
+    % TODO: ganti dengan screenshot percakapan AI Anda
+    \includegraphics[width=0.85\textwidth]{Figure/ifitera-header.png}
+    \caption{Tangkapan Layar Percakapan AI --- Sesi 1 (TODO: ganti caption)}
+    \label{fig:h03-ai-screenshot-1}
+\end{figure}

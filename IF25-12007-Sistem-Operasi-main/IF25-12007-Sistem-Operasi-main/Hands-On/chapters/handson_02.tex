@@ -1,0 +1,162 @@
+% ============================================================
+%  Hands-On 2 — Instalasi Ubuntu pada VirtualBox
+% ============================================================
+
+\chapter{Automasi dengan Bash Scripting}
+\label{chap:handson-02}
+
+% --- 1. Tugas ---
+\section{Tugas}
+
+Jawablah pertanyaan-pertanyaan berikut berdasarkan hasil praktikum Anda.
+Sertakan bukti berupa \textit{screenshot} atau penggalan keluaran terminal
+yang relevan pada setiap jawaban.
+
+\begin{enumerate}
+    \item \textbf{[Topik Pertanyaan 1]}\\
+    \textit{Buatlah dua direktori dengan nama mahasiswa\_namaanda dan matakuliah\_namaanda.
+Di dalam mahasiswa\_namaanda, buat berkas datadiri\_namaanda.txt. menggu
+nakan nano. Isi dengan: Nama, NIM, Program Studi, dan Angkatan. Di dalam
+matakuliah\_namaanda, buat berkas sistemoperasi\_namaanda.txt. Isi dengan:
+Nama, Kelas, dan Kode Mata Kuliah IF.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-1.png}
+    \caption{Membuat direktori mahasiswa\_namaanda dan matakuliah\_namaanda}
+    \label{fig:h01-pertanyaan-1}
+    \end{figure}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-2.png}
+    \caption{Membuat berkas datadiri\_namaanda.txt menggunakan nano, di dalam direktori
+matakuliah\_namaanda}
+    \label{fig:h01-pertanyaan-1}
+    \end{figure}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-3.png}
+    \caption{ Mengisi berkas datadiri\_namaanda.txt dengan Nama, NIM, Program Studi, dan
+Angkatan}
+    \label{fig:h01-pertanyaan-1}
+    \end{figure}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-4.png}
+    \caption{ Membuat berkas sistemoperasi\_namaanda.txt dengan nano, di dalam direktori
+matakuliah\_namaanda.}
+    \label{fig:h01-pertanyaan-1}
+    \end{figure}
+
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-5.png}
+    \caption{ Mengisi berkas sistemoperasi\_namaanda.txt dengan Nama, Kelas, dan Asisten Praktikum.}
+    \label{fig:h01-pertanyaan-1}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 2]}\\
+    \textit{Pindahkan direktori matakuliah\_namaandakedalammahasiswa\_namaanda menggunakan mv. Setelah itu, tampilkan isi sistemoperasi\_namaanda.txt menggunakan cat. }\\[0.3cm]
+    \textbf{Jawaban:}\\
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-6.png}
+    \caption{Memindahkan direktori matakuliah\_namaanda ke dalam mahasiswa\_namaanda, dan menampilkan berkas sistemoperasi\_namaanda.txt}
+    \label{fig:h02-pertanyaan-2}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 3]}\\
+    \textit{Demonstrasikan modifikasi hak akses dengan menghapus izin write (w) pada
+berkas datadiri\_namaanda.txt menggunakan chmod }\\[0.3cm]
+    \textbf{Jawaban:}\\
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-7.png}
+    \caption{ Menghapus izin write pada berkas datadiri\_namaanda.txt menggunakan chmod.}
+    \label{fig:h03-pertanyaan-3}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 4]}\\
+    \textit{Susun shell script bernama backup\_tugas.sh untuk mengotomasi penyalinan
+(cp-r)direktori mahasiswa\_namaanda.txtkedirektoribarubernamaArsip\_namaanda.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-8.png}
+    \caption{ Membuat file shell script backup\_tugas.sh dengan nano.}
+    \label{fig:h04-pertanyaan-4}
+    \end{figure}
+
+       \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-9.png}
+    \caption{ Menyusunisi shell script backup\_tugas.sh untuk menyalin mahasiswa\_namaanda
+ke Arsip\_namaanda menggunakan (cp-r).}
+    \label{fig:h04-pertanyaan-4}
+    \end{figure}
+
+    \item \textbf{[Topik Pertanyaan 5]}\\
+    \textit{Berikan izin eksekusi (chmod +x) dan jalankan skrip tersebut. Verivikasi hasil
+nya menggunakan ls untuk memastikan direktori arsip terbentuk utuh.}\\[0.3cm]
+    \textbf{Jawaban:}\\
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Figure/SO-10.png}
+    \caption{ Memberikan izin eksekusi pada backup\_tugas.sh dan menampilkan isi
+Arsip\_namaanda untuk menunjukan bahwa sudah berhasil}
+    \label{fig:h04-pertanyaan-4}
+    \end{figure}
+
+\end{enumerate}
+
+
+
+
+% --- 2. Kesimpulan ---
+\newpage
+\section{Kesimpulan}
+
+\noindent\textit{[Berdasarkan praktikum yang telah dilaksanakan, dapat disimpulkan bahwa mahasiswa telah berhasil memahami dasar-dasar penggunaan sistem operasi Linux, terutama mengenai peran vital komponen utama seperti kernel dan shell. Mahasiswa kini mampu memahami struktur hierarki sistem berkas Linux serta mahir melakukan navigasi direktori melalui Command Line Interface (CLI) menggunakan berbagai perintah dasar seperti ls, cd, mkdir, cp, mv, dan cat untuk pengelolaan file maupun direktori. Selain aspek navigasi, praktikum ini juga memberikan pemahaman mendalam mengenai konsep hak akses (permission) dan kepemilikan (ownership) pada sistem berbasis Unix, termasuk cara memodifikasinya menggunakan perintah chmod. Terakhir, mahasiswa juga telah mempelajari dasar-dasar shell scripting untuk otomatisasi tugas, yang diimplementasikan melalui pembuatan skrip sederhana seperti backup\_tugas.sh. Dengan menggabungkan sintaks Bash dan memberikan izin eksekusi pada skrip tersebut, mahasiswa mampu menjalankan proses penyalinan direktori secara otomatis melalui terminal.]}
+
+% --- 3. Lampiran: Bukti Penggunaan AI ---
+\newpage
+\section{Lampiran: Bukti Penggunaan AI}
+\label{sec:h01-lampiran-ai}
+
+Sesuai dengan kebijakan penggunaan kecerdasan buatan (AI) dalam kegiatan akademik,
+praktikan \textbf{wajib} mencantumkan setiap penggunaan alat bantu AI yang dilakukan
+selama pengerjaan hands-on ini. Ketidakjujuran dalam pelaporan penggunaan AI dianggap
+sebagai pelanggaran integritas akademik.
+
+\subsection{Identitas Penggunaan AI}
+
+\begin{table}[h]
+\caption{Informasi Alat AI yang Digunakan}
+\label{tab:h01-ai-info}
+\centering
+\begin{tabulary}{\textwidth}{|L|L|}
+\hline
+\textbf{Keterangan}   & \textbf{Isian} \\ \hline
+Nama alat AI          & \textit{(contoh: ChatGPT, GitHub Copilot, Gemini, dst.)} \\ \hline
+Versi / Model         & \textit{(contoh: GPT-4o, Gemini 1.5 Pro, dst.)} \\ \hline
+Tanggal penggunaan    & \textit{TODO: isi tanggal} \\ \hline
+Tujuan penggunaan     & \textit{TODO: jelaskan secara singkat untuk apa AI digunakan} \\ \hline
+\end{tabulary}
+\end{table}
+
+\subsection{Tangkapan Layar Percakapan AI}
+
+Sertakan tangkapan layar (\textit{screenshot}) percakapan dengan AI sebagai
+bukti otentik. Setiap gambar harus memperlihatkan \textbf{prompt} yang dikirimkan
+dan \textbf{respons} yang diterima secara jelas.
+
+\begin{figure}[h]
+    \centering
+    % TODO: ganti dengan screenshot percakapan AI Anda
+    \includegraphics[width=0.85\textwidth]{Figure/ifitera-header.png}
+    \caption{Tangkapan Layar Percakapan AI --- Sesi 1 (TODO: ganti caption)}
+    \label{fig:h01-ai-screenshot-1}
+\end{figure}
